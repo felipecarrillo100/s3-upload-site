@@ -1,0 +1,14 @@
+{
+  "bucket": "my-minio-bucket",
+  "source": "./dist",
+  "mode": "website",
+  "endpoint": "http://localhost:9000",
+  "key": "minioadmin",
+  "secret": "minioadmin123",
+  "exclude": [
+    "node_modules/**",
+    ".git/**",
+    "*.log",
+    ".DS_Store"
+  ]
+}
