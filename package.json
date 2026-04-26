@@ -1,6 +1,6 @@
 {
   "name": "s3-upload-site",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "High-performance S3 deployment utility with automatic website fidelity and glob exclusions.",
   "main": "dist/index.js",
   "bin": {
@@ -39,5 +39,9 @@
   "devDependencies": {
     "esbuild": "^0.28.0",
     "vitest": "^3.2.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/felipecarrillo100/s3-upload-site.git"
   }
 }
